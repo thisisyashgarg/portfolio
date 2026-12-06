@@ -5,6 +5,8 @@ import Writing from "@/components/Writing";
 import Contact from "@/components/Contact";
 import data, { PROFILE_PIC } from "@/src/lib/constants";
 
+export const revalidate = 3600;
+
 export default function Home() {
   return (
     <main className="mx-auto max-w-xl px-4 py-16 text-[15px] leading-relaxed sm:px-6 sm:py-28">
